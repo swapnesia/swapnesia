@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="284" viewBox="0 0 580 284" role="img" aria-labelledby="title desc">
+<title id="title">ElevenRust - Windows 11 shell in Rust</title>
+<desc id="desc">A violet spark leaves a Rust terminal, assembles four window panes and opens Start, Search and the Windows taskbar.</desc>
+<style>
+.spark,.flare{opacity:0}
+ .go{animation-duration:6.4s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+ .spark{animation-name:spark}.flare{animation-name:flare}
+ .windows{animation-name:windows}.taskbar{animation-name:taskbar}.start{animation-name:start}.search{animation-name:search}
+ .pane{animation-name:pane;transform-box:fill-box;transform-origin:center}
+ .a{--x:3.5px;--y:3.5px}.b{--x:-3.5px;--y:3.5px}.c{--x:3.5px;--y:-3.5px}.d{--x:-3.5px;--y:-3.5px}
+ .cursor{animation-name:cursor;animation-timing-function:step-end}
+ @keyframes spark{0%,12%{opacity:0;transform:translate(0,0)}16%{opacity:1}29%{opacity:1;transform:translate(214px,-10px)}34%,100%{opacity:0;transform:translate(222px,-10px)}}
+ @keyframes flare{0%,27%{opacity:0;transform:scale(.4)}31%{opacity:.75}41%,100%{opacity:0;transform:scale(1.45)}}
+ @keyframes windows{0%,19%{opacity:.11}37%,89%{opacity:1}100%{opacity:.11}}
+ @keyframes pane{0%,24%{opacity:0;transform:translate(var(--x),var(--y)) scale(.36)}29%{opacity:.8}40%,90%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.62)}}
+ @keyframes taskbar{0%,38%{opacity:.13}49%,88%{opacity:1}100%{opacity:.13}}
+ @keyframes start{0%,44%{opacity:0;transform:translateY(7px)}54%,88%{opacity:1;transform:translateY(0)}98%,100%{opacity:0;transform:translateY(5px)}}
+ @keyframes search{0%,51%{opacity:0;transform:translateY(4px)}60%,88%{opacity:1;transform:translateY(0)}98%,100%{opacity:0;transform:translateY(4px)}}
+ @keyframes cursor{0%,10%,84%,100%{opacity:1}6%,16%,40%,78%{opacity:.2}}
+
+</style>
+<rect width="580" height="284" rx="21" fill="#120f1c"/>
+<g font-family="Consolas,DejaVu Sans Mono,monospace">
+<g font-size="10"><text fill="#32274e" x="66 122 553 191 263 89 138 116 240 212 555 412 389 31 243 128 331 208 245 234 477 172 282 319 240 208 149 102 193 240" y="177 155 77 179 55 161 61 163 163 117 33 165 27 85 85 177 177 77 133 121 169 167 27 175 141 25 25 153 177 169">:.*..:*..*:*.*:*:***:...**:::*</text>
+<text fill="#51377d" x="241 95 195 60 549 221 550 255 301 319 214 23 190 80 548 548 508 75 220 234 209 559" y="89 59 23 161 123 117 111 91 175 179 73 25 23 149 109 165 173 25 61 177 183 173">*..*.:....::.*:*:***.*</text>
+<text fill="#7750b0" x="473 233 120 291 100 274 245 393 91 180 370 124 542 109" y="163 91 183 27 151 59 71 163 179 175 171 175 183 167">..............</text>
+<text fill="#9061e1" x="" y=""></text></g>
+<text x="31" y="46" font-size="22" fill="#8968b7" textLength="519" lengthAdjust="spacing">+---[ rust / windows shell ]--------+</text>
+<text x="31" y="179" font-size="22" fill="#8968b7" textLength="519" lengthAdjust="spacing">+-----------------------------------+</text>
+<g>
+ <rect x="35" y="70" width="165" height="80" rx="6" fill="#181225" stroke="#563b7f"/>
+ <path d="M35 91h165" fill="none" stroke="#392957"/>
+ <path d="M45 80h1m5 0h1m5 0h1" fill="none" stroke="#a071e4" stroke-width="2" stroke-linecap="round"/>
+ <text x="145" y="84" font-size="11" fill="#a482cf">rust</text>
+ <text x="46" y="116" font-size="17" fill="#db93ff">$</text>
+ <text x="64" y="116" font-size="15" fill="#ede5ff">cargo build</text>
+ <path class="go cursor" d="M162 118h8" fill="none" stroke="#d0a4ff" stroke-width="1.5"/>
+ <text x="46" y="138" font-size="10" fill="#a482cf">target: win32</text>
+</g>
+<path d="M202 109h46m-6-4 6 4-6 4" fill="none" stroke="#59417d" stroke-linecap="round"/>
+<g class="go windows">
+ <rect x="260" y="60" width="274" height="103" rx="7" fill="#181225" stroke="#865bbd" stroke-width="1.3"/>
+ <path d="M266 69H528M268 139H526" stroke="#483268" fill="none"/>
+ <path d="M271 65h2m4 0h2m4 0h2" fill="none" stroke="#8c68bf" stroke-linecap="round"/>
+ <path d="M473 72c14 12 21 28 47 39m-62-39c18 14 24 37 62 53" stroke="#3d2b60" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(367 77) scale(2.28)" fill="#ddb7ff"><path class="go pane a" d="M5 2.5H10.8Q11 2.5 11 2.7V10.7Q11 11 10.7 11H2.7Q2.5 11 2.5 10.8V5Q2.5 2.5 5 2.5Z"/><path class="go pane b" d="M13.2 2.5H19Q21.5 2.5 21.5 5V10.8Q21.5 11 21.3 11H13.3Q13 11 13 10.7V2.7Q13 2.5 13.2 2.5Z"/><path class="go pane c" d="M2.7 13H10.7Q11 13 11 13.3V21.3Q11 21.5 10.8 21.5H5Q2.5 21.5 2.5 19V13.2Q2.5 13 2.7 13Z"/><path class="go pane d" d="M13.3 13H21.3Q21.5 13 21.5 13.2V19Q21.5 21.5 19 21.5H13.2Q13 21.5 13 21.3V13.3Q13 13 13.3 13Z"/></g>
+<g class="go taskbar">
+ <rect x="266" y="140" width="262" height="17" rx="3" fill="#251937" stroke="#59417e"/>
+ <text x="276" y="152" font-size="9" fill="#b398d8">taskbar</text>
+ <path d="M5 2.5H10.8Q11 2.5 11 2.7V10.7Q11 11 10.7 11H2.7Q2.5 11 2.5 10.8V5Q2.5 2.5 5 2.5ZM13.2 2.5H19Q21.5 2.5 21.5 5V10.8Q21.5 11 21.3 11H13.3Q13 11 13 10.7V2.7Q13 2.5 13.2 2.5ZM2.7 13H10.7Q11 13 11 13.3V21.3Q11 21.5 10.8 21.5H5Q2.5 21.5 2.5 19V13.2Q2.5 13 2.7 13ZM13.3 13H21.3Q21.5 13 21.5 13.2V19Q21.5 21.5 19 21.5H13.2Q13 21.5 13 21.3V13.3Q13 13 13.3 13Z" transform="translate(369 141) scale(.6)" fill="#ddb7ff"/>
+ <circle cx="393" cy="148" r="3.2" fill="none" stroke="#d8b3ff" stroke-width="1.25"/><path d="m395.6 150.5 2.2 2.2m8-8.3 3.1.1 1.8 1.6h3.8v6.2h-8.7z" fill="none" stroke="#c49aff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M506 148l2 2 2-2m4-1.6v4.4h5.5v-4.4z" fill="none" stroke="#aa86d7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="go start">
+ <rect x="273" y="90" width="78" height="45" rx="4" fill="#261a39" stroke="#8968b7"/>
+ <text x="280" y="103" font-size="10" fill="#e5ccff">Start</text>
+ <path d="M281 111h9v5h-9zm14 0h9v5h-9zm14 0h9v5h-9zm-28 9h9v5h-9zm14 0h9v5h-9zm14 0h9v5h-9z" fill="#9767ce"/>
+ <path d="M327 111h15m-15 5h12m-12 5h8" stroke="#604388" stroke-linecap="round"/>
+</g>
+<g class="go search">
+ <rect x="436" y="88" width="88" height="24" rx="4" fill="#261a39" stroke="#8968b7"/>
+ <circle cx="446" cy="100" r="3" stroke="#d8b3ff" fill="none"/><path d="m448.3 102.2 2.3 2.3" stroke="#d8b3ff" stroke-linecap="round"/>
+ <text x="456" y="104" font-size="10" fill="#e5ccff">Search</text>
+</g>
+<g transform="translate(394 103)">
+ <path class="go flare" d="M0-23V-13m0 26v10m-23-23h10m26 0h10m-39-16 6 6m20 20 6 6m-32 0 6-6m20-20 6-6" fill="none" stroke="#be86ff" stroke-width="1.25" stroke-linecap="round"/>
+</g>
+<g class="go spark">
+ <path d="M158 113h11m-7-4h4m1 8h3" stroke="#8056bd" fill="none" stroke-linecap="round"/>
+ <path d="M172 111l3 3-3 3-3-3z" fill="#f2deff"/>
+</g>
+<text x="24" y="218" font-size="34" fill="#f3eaff" letter-spacing="-1">ElevenRust</text>
+<text x="497" y="218" font-size="24" fill="#c49aff">[&gt;]</text>
+<text x="24" y="255" font-size="22" fill="#cbb9e6" letter-spacing="-.6">Windows 11 shell in Rust</text>
+</g>
+</svg>
