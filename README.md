@@ -7,5 +7,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/swapnesia/elevenrust"><img src="./assets/elevenrust-motion.svg" width="580" alt="ElevenRust: a native Windows 11 shell in Rust, with Start, search, and the taskbar."></a>
+  <a href="https://github.com/swapnesia/elevenrust"><img src="./assets/elevenrust-motion.gif" width="580" alt="ElevenRust: a native Windows 11 shell in Rust, with Start, search, and the taskbar."></a>
 </p>
