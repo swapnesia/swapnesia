@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./watcher.svg" width="100%" alt="swapnesia · Saint Petersburg — an ASCII eye following a moving cursor">
+  <img src="./watcher-autoplay.svg" width="100%" alt="swapnesia · Saint Petersburg — an ASCII eye following a moving cursor">
 </p>
 
 <p align="center">
